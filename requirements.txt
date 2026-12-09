@@ -4,3 +4,4 @@ statsmodels
 pmdarima
 scikit-learn
 numpy
+arch
